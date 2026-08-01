@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+
+# Generated research artifacts
+data/processed/
+reports/*.html
+reports/*.pdf
+reports/*.csv
+reports/*.json
+!reports/.gitkeep
